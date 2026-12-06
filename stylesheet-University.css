@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  background-color: #fffafa;
+  
+font-family: "Zen Maru Gothic", sans-serif;
+font-weight: 700;
+}
+body {
+    background-image: url("勉強背景.png");
+    background-size:100% 800px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.header{
+    background-color:rgba(242, 250, 201, 0.993);
+    height:150px;
+}
+.headerlist a{
+  color:rgba(253, 210, 91, 0.993);
+    text-decoration:none;
+    transition:0.3s;
+}
+.headerlist a:hover{
+  color:rgba(255, 199, 17, 0.993);
+}
+.headerlogo{
+     padding-top: 50px;
+     padding-left: 20px;
+     font-size:50px;
+     font-weight:700px;
+}
+
+.headerlist ul{
+    float:right; 
+    display: flex;
+    padding: 10px 40px;
+}
+.headerlist li{
+    font-size:20px;
+    list-style:none;
+    float:right;
+    position: relative;
+    top: -60px;
+    padding:0 40px;
+    background-color:white;
+    border: 2px solid #fcee78;
+    margin: 0 5px;
+    border-radius: 15px;
+    
+}
+.Zemi{
+    padding:20px;
+    background-color: rgba(235, 250, 229, 0.9);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 30px auto;
+    width: 90%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.Zemitext{
+background-color:rgba(242, 250, 201, 0.993);
+    width:280px;
+    
+}
+.Zemi p{
+    font-size:25px;
+}
+.kokoroha{
+    float: right;
+margin-top: -570px;
+    margin-right: 250px;
+    padding-left: 0; 
+}
+.kokoroha a{
+    color:#0a0a0a;
+}
+.kokorohatext{
+    background-color:rgba(242, 250, 201, 0.993);
+    width:280px;
+}
+.kokoroha p{
+    font-size:25px;
+}
+.Zemiimage{
+    width:350px;
+}
+.Zemiimage2{
+    width:350px;
+}
+/* これは一番下にする */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s, transform 1s;
+}
+
+/* 表示されるとき */
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}

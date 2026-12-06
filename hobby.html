@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>趣味</title>
+    <link rel="stylesheet" href="stylesheet-hobby.css">
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+<div class="header">
+    <div class="headerlogo" id="typing"></div>
+    <div class="headerlist fade-in">
+        <ul>
+           <li><a href ="index.html">ホーム</a></li>
+           <li><a href="hobby.html">趣味</a></li>
+           <li><a href="favorite.html">特技</a></li>
+           <li><a href="University.html">大学での活動</a></li>
+           <li><a href="Conmany.html">入社後の意気込み</a></li>
+        </ul>
+    </div>
+  </div>
+  <div class="squishy fade-in">
+    <h1 class="squishytext">スクイーズ</h1>
+    <p>最近スクイーズにドはまり中!<br>taoniniやMellojoy、ぷにっこというメーカーのスクイーズがお気に入りです<br>なんと一つ２０００円～４０００円という高値です<br>ぷにっこは日本の会社で池袋などに店舗もあり、<br>上田のロフトにも数種類のスクイーズが出ていたので気軽に購入できます♬</p>
+<video controls width="200">
+    <source src="タオニ二.mp4" type="video/mp4">
+</video>
+<video controls width="200">
+    <source src="メロジョイ.mp4" type="video/mp4">
+</video>
+<video controls width="200">
+    <source src="ぷにっこ店舗.mp4" type="video/mp4">
+</video>
+  </div>
+  <div class="Disney fade-in">
+    <h1 class="Disneytext">ディズニー</h1>
+    <p>年に４～６回はディズニーに行っています<br>ショーやパレードが好きです<br>好きなキャラはシンデレラとミッキー<br>冬の期間は大人気のリンリンというキャラのグッズも！</p>
+  
+  <video class="disney-video" controls width="200">
+    <source src="ディズニー動画.mp4" type="video/mp4">
+</video>
+<img class="Disneyimage" src="画像１.jpg" alt="disneyimage">
+<img class="Disneyrinnrinnimage" src="りるりんりん画像.webp" alt="disneyrinnrinnimage">
+</div>
+
+  </body>
+</html>
+<script>
+const message = "趣味";
+let index = 0;
+
+function typing() {
+    if (index < message.length) {
+        document.getElementById("typing").textContent += message[index];
+        index++;
+        setTimeout(typing, 360);
+    }
+}
+typing();
+</script>
+<script>
+const targets = document.querySelectorAll(".fade-in");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+});
+
+targets.forEach((target) => {
+    observer.observe(target);
+});
+</script>
+     </body>
+</html>

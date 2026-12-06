@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>大学での活動</title>
+    <link rel="stylesheet" href="stylesheet-University.css">
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+<div class="header">
+    <div class="headerlogo" id="typing"></div>
+    <div class="headerlist fade-in">
+        <ul>
+           <li><a href ="index.html">ホーム</a></li>
+           <li><a href="hobby.html">趣味</a></li>
+           <li><a href="favorite.html">特技</a></li>
+           <li><a href="University.html">大学での活動</a></li>
+           <li><a href="Conmany.html">入社後の意気込み</a></li>
+        </ul>
+    </div>
+  </div>
+   <div class="Zemi fade-in">
+<h1 class="Zemitext">ゼミでの活動</h1>
+<p>所属しているゼミでは<br>長野県の平谷村という地区をテーマにした<br>ゲームの開発を行っています<br>ゲーム内容としては土地開発をしながら農作業や狩り、<br>建築などを楽しむことができます</p>
+<img class ="Zemiimage" img src ="スクリーンショット 2026-08-21 114858.png" alt="Zemiimage">
+<img class ="Zemiimage2" img src ="スクリーンショット 2026-10-29 120448.png" alt="Zemiimage2">
+  </div>
+  <div class="kokoroha fade-in">
+<h1 class="kokorohatext">卒論のアプリ開発</h1>
+<p>メンタルケアアプリ、<br>「ココロハ」の開発を行っています</p>
+<p>
+    <a href="https://git-hub-mika-nishizawa-soturon-mika1228s-projects.vercel.app/">
+        ココロハのアプリへ
+    </a>
+</p>
+
+  </div>
+  <script>
+const message = "大学での活動";
+let index = 0;
+
+function typing() {
+    if (index < message.length) {
+        document.getElementById("typing").textContent += message[index];
+        index++;
+        setTimeout(typing, 260);
+    }
+}
+typing();
+</script>
+<script>
+const targets = document.querySelectorAll(".fade-in");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+});
+
+targets.forEach((target) => {
+    observer.observe(target);
+});
+</script>
+</body>

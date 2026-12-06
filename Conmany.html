@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>入社後の意気込み</title>
+    <link rel="stylesheet" href="stylesheet-conmary.css">
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+<div class="header">
+    <div class="headerlogo" id="typing"></div>
+    <div class="headerlist fade-in">
+        <ul>
+           <li><a href ="index.html">ホーム</a></li>
+           <li><a href="hobby.html">趣味</a></li>
+           <li><a href="favorite.html">特技</a></li>
+           <li><a href="University.html">大学での活動</a></li>
+           <li><a href="Conmany.html">入社後の意気込み</a></li>
+        </ul>
+    </div>
+  </div>
+<div class="conmany fade-in">
+  <div class="conmany１">
+    <h1 class="conmanytext">挑戦すること！</h1>
+  </div>
+ 
+  <div class="conmany2">
+    <h1 class="conmanytext">常に学ぶ姿勢を忘れず、<br>研修や新しい技術の習得にも積極的に取り組み、挑戦を通して自分の可能性を広げたいです</h1>
+  </div>
+  </div>
+  <script>
+const message = "入社後の意気込み";
+let index = 0;
+
+function typing() {
+    if (index < message.length) {
+        document.getElementById("typing").textContent += message[index];
+        index++;
+        setTimeout(typing, 260);
+    }
+}
+typing();
+</script>
+<script>
+const targets = document.querySelectorAll(".fade-in");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+});
+
+targets.forEach((target) => {
+    observer.observe(target);
+});
+</script>
+</body>

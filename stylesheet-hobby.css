@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  background-color: #fffafa;
+  
+font-family: "Zen Maru Gothic", sans-serif;
+font-weight: 700;
+}
+body {
+    background-image: url("趣味背景.jpg");
+    background-size:100% 700px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.header{
+    background-color:rgba(210, 239, 252, 0.993);
+    height:150px;
+}
+.headerlist a{
+  color:rgba(20, 172, 242, 0.993);
+    text-decoration:none;
+    transition:0.3s;
+}
+.headerlist a:hover{
+  color:rgba(60, 190, 251, 0.993);
+}
+.headerlogo{
+     padding-top: 50px;
+     padding-left: 20px;
+     font-size:50px;
+     font-weight:700px;
+}
+
+.headerlist ul{
+    float:right; 
+    display: flex;
+    padding: 10px 40px;
+}
+.headerlist li{
+    font-size:20px;
+    list-style:none;
+    float:right;
+    position: relative;
+    top: -60px;
+    padding:0 40px;
+    background-color:white;
+    border: 2px solid #a6caff;
+    margin: 0 5px;
+    border-radius: 15px;
+    
+}
+.squishy{
+    padding:20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 30px auto;
+    width: 90%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.squishytext{
+    background-color:rgba(210, 239, 252, 0.993);
+    width:200px;
+}
+.Disney{
+    float: right;
+    margin-top: -650px;
+    margin-right: 100px;
+    padding-left: 0;
+    position: relative;
+}
+.Disneytext{
+     background-color:rgba(210, 239, 252, 0.993);
+     width:200px;
+}
+.disney-video {
+     width: 200px;
+    margin: 0;
+    position: relative;
+    top: 30px;
+    left: 0;
+}
+
+.Disneyimage{
+   width: 300px;
+    margin: 0;
+    position: relative;
+    top: -100px;
+    
+}
+.Disneyrinnrinnimage{
+    width: 150px;
+    margin: 0;
+    position: relative;
+    top: -380px;
+    left:10px;
+    border-radius:50%;
+    object-fit:cover;
+}
+/* これは一番下にする */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s, transform 1s;
+}
+
+/* 表示されるとき */
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>自己紹介</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+  <div class="header">
+    <div class="headerlogo" id="typing"></div>
+    <div class="headerlist fade-in">
+        <ul>
+           <li><a href ="#main">ホーム</a></li>
+           <li><a href="hobby.html">趣味</a></li>
+           <li><a href="favorite.html">特技</a></li>
+           <li><a href="University.html">大学での活動</a></li>
+           <li><a href="Conmany.html">入社後の意気込み</a></li>
+        </ul>
+    </div>
+  </div>
+    <div class="main fade-in">
+        <h1>名前：西澤実花</h1>
+        <h1>大学名：長野大学　企業情報学部</h1>
+        <p class="hitokoto">一言</p>
+        <p>身長が175cmあるので一目見るだけで覚えられると思います！<br>身長高くても運動は苦手ですｗ</p>
+    </div>
+    <script>
+const message = "自己紹介";
+let index = 0;
+
+function typing() {
+    if (index < message.length) {
+        document.getElementById("typing").textContent += message[index];
+        index++;
+        setTimeout(typing, 360);
+    }
+}
+
+typing();
+</script>
+<script>
+const targets = document.querySelectorAll(".fade-in");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+});
+
+targets.forEach((target) => {
+    observer.observe(target);
+});
+</script>
+     </body>
+</html>

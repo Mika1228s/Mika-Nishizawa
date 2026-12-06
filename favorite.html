@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>特技</title>
+    <link rel="stylesheet" href="stylesheet-favorite.css">
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+<div class="header">
+    <div class="headerlogo" id="typing"></div>
+    <div class="headerlist fade-in">
+        <ul>
+           <li><a href ="index.html">ホーム</a></li>
+           <li><a href="hobby.html">趣味</a></li>
+           <li><a href="favorite.html">特技</a></li>
+           <li><a href="University.html">大学での活動</a></li>
+           <li><a href="Conmany.html">入社後の意気込み</a></li>
+        </ul>
+    </div>
+  </div>
+  <body>
+    <div class="guiter fade-in">
+        <h1 class="guitertext">ギター</h1>
+        <p>高校生の頃にバンド活動をしていたので<br>エレキギターが得意です<br>たまに弾き語りもしています</p>
+        <img class="guiterimage" src="guiter.jpg" alt="guiterimage">
+    </div>
+    <div class="piano fade-in">
+        <h1 class="pianotext">ピアノ</h1>
+        <p>保育園の頃からやっていたので<br>ディズニーの曲やゆずの曲などを<br>弾くことができます</p>
+        <img class="pianoimage" src="piano.jpg" alt="pianoimage">
+    </div>
+    <div class="sleep fade-in">
+        <h1 class="sleeptext">食べること</h1>
+        <p>大食いではないですが食べ歩きとかは無限にできます！<br>ディズニーに行くと一日中食べ歩きできます<br>消化も早くいつもおなかが鳴っています</p>
+        <img class="food1image" src="food1.jpg" alt="food1image">
+        <img class="food2image" src="food2.jpg" alt="food2image">
+        <img class="food3image" src="food3.jpg" alt="food3image">
+    </div>
+  </body>
+  <script>
+const message = "特技";
+let index = 0;
+
+function typing() {
+    if (index < message.length) {
+        document.getElementById("typing").textContent += message[index];
+        index++;
+        setTimeout(typing, 400);
+    }
+}
+typing();
+</script>
+<script>
+const targets = document.querySelectorAll(".fade-in");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+});
+
+targets.forEach((target) => {
+    observer.observe(target);
+});
+</script>
+     </body>
+</html>

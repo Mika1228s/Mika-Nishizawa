@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  background-color: #fffafa;
+  
+font-family: "Zen Maru Gothic", sans-serif;
+font-weight: 700;
+}
+body {
+    background-image: url("背景画像花.jpg");
+    background-size:100% 700px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.header{
+    background-color:rgba(255, 234, 237, 0.993);
+    height:150px;
+}
+.headerlogo{
+     padding-top: 50px;
+     padding-left: 20px;
+     font-size:50px;
+     font-weight:700px;
+}
+
+.headerlist ul{
+    float:right; 
+    display: flex;
+    padding: 10px 40px;
+    
+}
+.headerlist a{
+  color:#DB7093;
+    text-decoration:none;
+    transition:0.3s;
+}
+.headerlist a:hover{
+  color:#FF1493;
+}
+.headerlist li{
+    font-size:20px;
+    list-style:none;
+    float:right;
+    position: relative;
+    top: -60px;
+    padding:0 40px;
+    background-color:white;
+    border: 2px solid #ff69b4;
+    margin: 0 5px;
+    border-radius: 15px;
+    
+    
+}
+.main {
+  width: 80%;
+  margin: 0 auto;
+  padding-top:150px;
+  margin:0;
+}
+
+.main h1{
+  font-size:60px;
+  margin-top:-80px;
+  line-height: 3;
+  padding-left:20px;
+}
+
+.main p{
+  font-size:40px;
+  padding-left:20px;
+}
+.hitokoto{
+  background-color:rgba(255, 255, 255, 0.993);
+  width:80px;
+  margin:30px;
+  padding:10px;
+border-radius:10%;
+}
+/* これは一番下にする */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s, transform 1s;
+}
+
+/* 表示されるとき */
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
